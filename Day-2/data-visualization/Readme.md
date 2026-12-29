@@ -1,10 +1,10 @@
 
 
-\# Day 2 - Exploratory Data Visualizations
+# Day 2 - Exploratory Data Visualizations
 
 
 
-\## About
+## About
 
 This is my Day 2 Python project.
 
@@ -14,53 +14,53 @@ understand data and create different charts.
 
 
 
-\## What I did
+## What I did
 
-\- Created a scatter plot to compare study hours and marks.
+- Created a scatter plot to compare study hours and marks.
 
-\- Created a correlation heatmap.
+- Created a correlation heatmap.
 
-\- Created a distribution curve of student marks.
+- Created a distribution curve of student marks.
 
-\- Saved all charts as PNG images.
+- Saved all charts as PNG images.
 
-\- Added basic input validation to check the dataset.
-
-
-
-\## Libraries used
-
-\- Pandas
-
-\- Matplotlib
-
-\- Seaborn
+- Added basic input validation to check the dataset.
 
 
 
-\## Requirements
+## Libraries used
+
+- Pandas
+
+- Matplotlib
+
+- Seaborn
+
+
+
+## Requirements
 
 Python 3
 
 
 
-\## How to run
+## How to run
 
 
 
-1\. Install the required libraries:
+1. Install the required libraries:
 
 
 
-&#x20;  pip install pandas matplotlib seaborn
+&x20;  pip install pandas matplotlib seaborn
 
 
 
-2\. Keep main.py and students.csv in the same folder.
+2. Keep main.py and students.csv in the same folder.
 
 
 
-3\. Run the program:
+3. Run the program:
 
 
 
@@ -68,7 +68,7 @@ Python 3
 
 
 
-\## Output
+## Output
 
 The program automatically creates a charts folder
 
@@ -76,11 +76,11 @@ containing the following images:
 
 
 
-\- scatter\_plot.png
+- scatter\_plot.png
 
-\- heatmap.png
+- heatmap.png
 
-\- distribution.png
+- distribution.png
 
 
 
