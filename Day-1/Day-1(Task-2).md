@@ -1,5 +1,3 @@
-
-
 \# NumPy Vector Calculations
 
 
@@ -8,13 +6,11 @@
 
 This is my Day 1 Python project.
 
-I used NumPy to perform basic array and
-
-matrix operations.
+I used NumPy to perform basic array and matrix operations.
 
 
 
-\## Operations performed
+\## Operations Performed
 
 \- Array addition
 
@@ -40,7 +36,7 @@ matrix operations.
 
 
 
-\## How to run
+\## How to Run
 
 
 
@@ -48,7 +44,11 @@ matrix operations.
 
 
 
+&#x20;  ```bash
+
 &#x20;  pip install numpy
+
+&#x20;  ```
 
 
 
@@ -56,13 +56,15 @@ matrix operations.
 
 
 
+&#x20;  ```bash
+
 &#x20;  python main.py
 
+&#x20;  ```
 
 
-\## Library used
 
-NumPy
+\## Library Used
 
-
+\- NumPy
 
